@@ -1,0 +1,124 @@
+[
+    {
+        "id": "fisica",
+        "title": "Física",
+        "description": "Estudo completo de Física para ensino médio e superior",
+        "color": "#3B82F6",
+        "topics": [
+            {
+                "id": "mecanica",
+                "title": "Mecânica",
+                "order": 2,
+                "lessons": [
+                    {
+                        "id": "mec-01",
+                        "title": "Cinemática: Conceitos Básicos",
+                        "duration": 1450,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+                        "order": 1
+                    },
+                    {
+                        "id": "mec-02",
+                        "title": "Movimento Uniforme",
+                        "duration": 1320,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+                        "order": 2
+                    },
+                    {
+                        "id": "mec-03",
+                        "title": "Movimento Uniformemente Variado",
+                        "duration": 1680,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+                        "order": 3
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "matematica",
+        "title": "Matemática",
+        "description": "Fundamentos de Matemática do Ensino Médio",
+        "color": "#10B981",
+        "topics": [
+            {
+                "id": "algebra",
+                "title": "Álgebra",
+                "order": 1,
+                "lessons": [
+                    {
+                        "id": "alg-01",
+                        "title": "Equações do 1º Grau",
+                        "duration": 1180,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+                        "order": 1
+                    },
+                    {
+                        "id": "alg-02",
+                        "title": "Equações do 2º Grau",
+                        "duration": 1420,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/SubaruOutbackOnStreetAndDirt.mp4",
+                        "order": 2
+                    },
+                    {
+                        "id": "alg-03",
+                        "title": "Sistemas de Equações",
+                        "duration": 1560,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+                        "order": 3
+                    }
+                ]
+            },
+            {
+                "id": "geometria",
+                "title": "Geometria",
+                "order": 2,
+                "lessons": [
+                    {
+                        "id": "geo-01",
+                        "title": "Geometria Plana: Triângulos",
+                        "duration": 1290,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+                        "order": 1
+                    },
+                    {
+                        "id": "geo-02",
+                        "title": "Teorema de Pitágoras",
+                        "duration": 980,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+                        "order": 2
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "quimica",
+        "title": "Química",
+        "description": "Química Geral e Orgânica",
+        "color": "#8B5CF6",
+        "topics": [
+            {
+                "id": "atomistica",
+                "title": "Atomística",
+                "order": 1,
+                "lessons": [
+                    {
+                        "id": "atom-01",
+                        "title": "Estrutura Atômica",
+                        "duration": 1350,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+                        "order": 1
+                    },
+                    {
+                        "id": "atom-02",
+                        "title": "Tabela Periódica",
+                        "duration": 1520,
+                        "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+                        "order": 2
+                    }
+                ]
+            }
+        ]
+    }
+]
